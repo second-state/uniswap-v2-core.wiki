@@ -46,3 +46,11 @@ Some functions inherit from bases both public function and public state variable
     - PERMIT_TYPEHASH
     - nonces
     - permit
+
+---
+
+### Minor changes listed below
+
+- chainid -> chainid()
+- Explicit type conversion
+- Use type(Type).max replace Type(-1) 
