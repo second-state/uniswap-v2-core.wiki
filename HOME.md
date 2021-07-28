@@ -25,13 +25,13 @@ https://github.com/ethereum/solidity/blob/develop/Changelog.md#060-2019-12-17
 General: New reserved keywords: override, receive, and virtual.  
 https://docs.soliditylang.org/en/latest/contracts.html#function-overriding  
 The overriding function must then use the override keyword in the function header.
-> Add override keyword into child contract's functions if need
+> Add override keyword into child contract's functions and state variables if need
 
 ---
 
 1452_error, "Cannot override public state variable."
 Some functions inherit from bases both public function and public state variable two kinds. But second case couldn't be overridden.
-> Remove conclict base contract's virtual functions.
+> Remove the conflict base contract's virtual functions.
 - IUniswapV2Pair
     - name
     - symbol
@@ -47,6 +47,14 @@ Some functions inherit from bases both public function and public state variable
     - nonces
     - permit
 
+---
+
+### Limitation
+
+Currently SOLL couldn't generate EWASM for constructor with parameters.
+> Remove parameter in constructor.
+- UniswapV2Factory.sol
+    
 ---
 
 ### Minor changes listed below
