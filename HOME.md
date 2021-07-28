@@ -1,4 +1,6 @@
-## Major changes listed below
+# Fix compile error after upgrade to solc 0.8.6
+
+### Major changes listed below
 
 https://github.com/ethereum/solidity/blob/develop/Changelog.md#070-2020-07-28  
 Type checker: Disallow events with same name and parameter types in inheritance hierarchy.
